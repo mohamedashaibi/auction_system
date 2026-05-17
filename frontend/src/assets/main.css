@@ -1,0 +1,28 @@
+* {
+  font-family: 'Cairo', system-ui, sans-serif;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+body {
+  font-family: 'Cairo', system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: all 0.3s ease;
+  padding: 3px;
+}
+
+
